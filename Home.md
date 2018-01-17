@@ -8,7 +8,7 @@ ur5_webgui is a simple web-based utility for Universal Robots UR5 with following
 
 Insert picture
 
-Next: See how to install
+[Next: See how to install](https://github.com/CRH380B-6216L/ur5_webgui/wiki/Installation)
 connect to UR5
 
 How to run the web UI
