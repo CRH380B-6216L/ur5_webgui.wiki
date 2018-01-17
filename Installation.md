@@ -19,8 +19,10 @@ cd ..
 catkin_make
 ```
 **Explanation:**
-The dependencies *rosbridge-server* and *universal-robot* are installed via apt-get tool. If ROS is correctly installed, the variable $ROS_DISTRO will be automatically replaced with its value and the packages will be installed.
+The dependencies *rosbridge-server*, *tf2-web-republisher* and *universal-robot* are installed via apt-get tool. If ROS is correctly installed, the variable $ROS_DISTRO will be automatically replaced with its value and the packages will be installed.
 
 Then you go to the Catkin workspace and download the source of this application and its dependencies. If the workspace path is different, you should change it to its exact location in your machine.
 
 Finally, `catkin_make` build up the application and its dependencies with their codes and you will be able to run or launch them.
+
+[Next: Start up the application](https://github.com/CRH380B-6216L/ur5_webgui/wiki/Startup-the-application)
