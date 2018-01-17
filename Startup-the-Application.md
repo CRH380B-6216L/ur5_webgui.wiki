@@ -28,3 +28,5 @@ roslaunch ur5_webgui ur5_sim.launch
 This will start Gazebo application with a virtual UR5 in your machine. Your operates in the application will make effect on this virtual robot.
 
 If gazebo doesn't start correctly, just Ctrl-C and run the command above again.
+
+[Next: Use of application](https://github.com/CRH380B-6216L/ur5_webgui/wiki/Use-of-Application)
